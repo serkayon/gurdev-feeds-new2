@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+paho-mqtt
+sqlalchemy
+psycopg[binary]
+pydantic-settings>=2.5.0
+tzdata>=2024.1
